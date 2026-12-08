@@ -33,6 +33,16 @@ Pensado para un viaje tranquilo, seguro y bien explicado.
 
 ---
 
+## 📁 Estructura
+- `index.html`: Modo 1, ciudadanos con prisa
+- `accesibilidad.html`: Modo 2, movilidad reducida
+- `planificador.html`: Modo 3, adultos mayores
+- `css/styles.css` y `js/app.js`: estilos y comportamiento compartidos
+
+> Las funciones de IA, voz, pagos y estado en tiempo real son **simulaciones** del prototipo.
+
+---
+
 ## 🛠️ Tecnologías
 - HTML5
 - [Tailwind CSS](https://tailwindcss.com/)
